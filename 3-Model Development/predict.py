@@ -6,31 +6,7 @@ import pandas as pd
 from sklearn.metrics import accuracy_score, confusion_matrix, roc_auc_score
 
 
-SELECTED_FEATURES = [
-    "Age",
-    "Residualtumor",
-    "original_ngtdm_Strength_CE-T1",
-    "wavelet-LLH_firstorder_RobustMeanAbsoluteDeviation_T2",
-    "wavelet-LLH_glcm_ClusterProminence_T2",
-    "original_ngtdm_Busyness_CE-T1",
-    "wavelet-LLH_firstorder_Variance_CE",
-    "wavelet-LLH_firstorder_RootMeanSquared_CE",
-    "wavelet-LLH_glcm_Autocorrelation_T2",
-    "original_gldm_SmallDependenceLowGrayLevelEmphasis_CE-T1",
-    "log-sigma-5-0-mm-3D_gldm_DependenceEntropy_T1",
-    "original_gldm_SmallDependenceHighGrayLevelEmphasis_CE-T1",
-    "log-sigma-5-0-mm-3D_glszm_ZoneVariance_T1",
-    "wavelet-LLH_firstorder_RootMeanSquared_T2",
-    "log-sigma-5-0-mm-3D_glszm_ZoneVariance_CE",
-    "log-sigma-5-0-mm-3D_glszm_ZonePercentage_T1",
-    "wavelet-LLH_glszm_GrayLevelNonUniformityNormalized_CE",
-    "log-sigma-5-0-mm-3D_glszm_ZonePercentage_CE",
-    "wavelet-LLH_glrlm_ShortRunLowGrayLevelEmphasis_CE",
-    "wavelet-LLH_glrlm_RunVariance_CE",
-    "log-sigma-5-0-mm-3D_ngtdm_Contrast_T2",
-    "wavelet-LLH_gldm_DependenceNonUniformity_T2",
-    "wavelet-LLH_glszm_LargeAreaEmphasis_T2",
-]
+SELECTED_FEATURES = ["feature list"]
 
 
 def parse_dataset_argument(value: str) -> tuple[str, Path]:
